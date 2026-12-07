@@ -59,6 +59,11 @@ p { margin: 0; }
 .botao-g { min-height: 54px; padding: 0 26px; font-size: 1.06rem; }
 .ico { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
 
+/* Aviso da prévia */
+.aviso-previa { background: var(--tinta); color: #fff; }
+.aviso-previa p { max-width: var(--largura); margin: 0 auto; padding: 10px 24px; font-size: .95rem; line-height: 1.45; }
+.aviso-previa strong { color: var(--laranja); }
+
 /* Topo */
 .topo { position: sticky; top: 0; z-index: 20; background: rgba(252, 247, 244, .92); backdrop-filter: blur(8px); border-bottom: 1px solid transparent; transition: border-color .3s; }
 .topo.rolou { border-bottom-color: var(--linha); }
